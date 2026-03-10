@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz - Pergunta 2</title>
+
+<script>
+     var tempo = 0;
+    var pontos = parseInt(sessionStorage.getItem("varPontos"))
+  function resposta(opcao){
+    if(opcao == 2){
+        alert("Resposta correta")
+        pontos = pontos + 1
+    } else{
+        alert("Resposta incorreta")
+    }
+    sessionStorage.setItem('varPontos', pontos)
+    window.location.href = "pergunta3.html"
+    }
+
+    function formatarTempo(tempo) {
+        let horas = Math.floor(tempo / 3600);
+        let minutos = Math.floor((tempo % 3600) / 60);
+        let segundos = tempo % 60;
+        return `${String(horas).padStart(2, '0')}:${String(minutos).padStart(2, '0')}:${String(segundos).padStart(2, '0')}`;
+    }
+
+    formatarTempo(tempo)
+intervalo = setInterval(() => {
+      tempo++;
+      document.getElementById('display').innerText = formatarTempo(tempo);
+    }, 1000); // Atualiza a cada 1 segundo [2]
+    
+</script>
+
+</head>
+<header>
+    
+</header>
+<body>
+    
+
+  <section id="quiz"> 
+
+    <div class="pergunta">
+        <h1>2 - Quantos planetas existem <br> no sistema solar?</h1>
+    </div>
+    <hr>
+
+    <div class="opcao">
+        <button class="opcaobutton" onclick="resposta(1)"><h1>9</h1></button>
+        <button class="opcaobutton" onclick="resposta(2)"><h1>8</h1></button>
+        <button class="opcaobutton" onclick="resposta(3)"><h1>10</h1></button>
+        <button class="opcaobutton" onclick="resposta(4)"><h1>7</h1></button>
+    </div>
+    
+  </section> 
+
+</body>
+<footer>
+
+</footer>
+
+</html>

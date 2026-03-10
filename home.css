@@ -1,0 +1,41 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family:cursive
+}
+
+body {
+    background: linear-gradient(to left, black, gray);
+     display: flex;
+    flex-direction: column;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: auto;
+    margin-bottom: auto;
+    font-size: 25px;
+    gap: 45px;
+}
+
+button {
+    border-radius: 35px;
+    height: 100px;
+    width: 220px;
+    cursor: pointer;
+    background-color: rgba(250, 241, 241, 0.63);
+    transition: background-color .9s;
+    border: none;
+    text-decoration: none;
+    
+}
+
+button:hover {
+    background-color: rgba(95, 93, 93, 0.808);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+

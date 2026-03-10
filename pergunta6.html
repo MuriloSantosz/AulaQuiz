@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz - Pergunta 6</title>
+
+<script>
+   var pontos = parseInt(sessionStorage.getItem("varPontos"))
+  function resposta(opcao){
+    if(opcao == 4){
+        alert("Resposta correta")
+        pontos = pontos + 1
+    } else{
+        alert("Resposta incorreta")
+    }
+    sessionStorage.setItem('varPontos', pontos)
+    window.location.href = "pergunta7.html"
+    }
+</script>
+
+</head>
+<header>
+    
+</header>
+<body>
+    
+
+  <section id="quiz"> 
+
+    <div class="pergunta">
+        <h1>6- Qual é o único país do mundo que possui uma bandeira <br> que não é quadrilátera?</h1>
+    </div>
+    <hr>
+
+    <div class="opcao">
+        <button class="opcaobutton" onclick="resposta(1)"><h1>Vaticano</h1></button>
+        <button class="opcaobutton" onclick="resposta(2)"><h1>Bultão</h1></button>
+        <button class="opcaobutton" onclick="resposta(3)"><h1>Bulgária</h1></button>
+        <button class="opcaobutton" onclick="resposta(4)"><h1>Nepal</h1></button>
+    </div>
+    
+  </section> 
+
+</body>
+<footer>
+
+</footer>
+
+</html>

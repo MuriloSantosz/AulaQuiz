@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz - Pergunta 1</title>
+
+<script>
+    var pontos = 0
+    function resposta(opcao){
+    if(opcao == 1){
+        alert("Resposta correta")
+        pontos = pontos + 1
+    } else{
+        alert("Resposta incorreta")
+    }
+    sessionStorage.setItem('varPontos',pontos)
+    window.location.href = "pergunta2.html"
+    }
+
+
+</script>
+
+</head>
+<header>
+    
+</header>
+<body>
+    
+  <section id="quiz"> 
+
+    <div class="pergunta">
+        <h1>1 - Qual é o país com maior <br> gasto político do mundo?</h1>
+    </div>
+    <hr>
+
+    <div class="opcao">
+        <button class="opcaobutton" onclick="resposta(1)"><h1>Brasil</h1></button>
+        <button class="opcaobutton" onclick="resposta(2)"><h1>EUA</h1></button>
+        <button class="opcaobutton" onclick="resposta(3)"><h1>Alemanha</h1></button>
+        <button class="opcaobutton" onclick="resposta(4)"><h1>Argentina</h1></button>
+    </div>
+
+  </section> 
+
+</body>
+
+<footer>
+    
+</footer>
+
+</html>
